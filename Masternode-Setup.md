@@ -1,6 +1,6 @@
 # Masternode Setup Guide
 ## Introduction
-This guide covers the setup of a single masternode on a Linux system. Do compile and run RACE on linux please see the [building guide](https://github.com/racecrypto/racecoin/blob/master/doc/build-unix.md).
+This guide covers the setup of a single masternode on a Linux system. To compile and run RACE on linux please see the [building guide](https://github.com/racecrypto/racecoin/blob/master/doc/build-unix.md).
 
 Requirements:
 * 1.000 RACE
