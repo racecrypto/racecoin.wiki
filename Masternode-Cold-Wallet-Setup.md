@@ -3,14 +3,17 @@
 This guide covers the setup of a single masternode on a Linux system. The node will be setup as a cold node - means the coins will never leave your local wallet. 
 
 Requirements:
-* 1.000 RACE
-* Masternode Server (Linux VPS (Ubuntu 15.04 x64), online 24/7)
+* 1.000 RACE hereafter your LOCAL WALLET
+* Masternode Server: raced on Linux VPS (Ubuntu 15.04 x64), online 24/7 - hereafter REMOTE WALLET
 * Unique IPv4 address
 
 To compile and run RACE on linux please see the [building guide](https://github.com/racecrypto/racecoin/blob/master/doc/build-unix.md).
 
 ## Configuration
+As written above, your local wallet with your 1000 RACE will be called LOCAL hereafter, the masternode server and it's wallet will be called REMOTE hereafter.
+
 ### 1) Startup
+Startup both wallets and make sure both (LOCAL and REMOTE) are fully synced.
 Startup `raced` with default settings and wait for it to sync. To verify that it has also fully synced check the output of `race-cli mnsync status`:
 ```bash
 ~# race-cli mnsync status
