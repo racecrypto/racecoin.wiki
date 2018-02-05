@@ -82,4 +82,4 @@ An example is in the masternode.conf file just above which should help you.
 - Make sure you having the masternode tab enabled on your LOCAL wallet (Settings->Options->Wallet->Show Masternode Tab).
 - restart your LOCAL wallet (Closing and starting again)
 ### 5) Start your MN
-Start your MN by clicking on the masternode tab in your LOCAL wallet and start it by rightclicking.
+Start your MN by clicking on the masternode tab in your LOCAL wallet and start it by right click -> Start alias.
