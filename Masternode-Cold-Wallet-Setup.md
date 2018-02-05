@@ -47,7 +47,7 @@ Now we switch to your REMOTE wallet - the one running on the Linux VPS. Make sur
 To generate a privatekey for your masternode you now need to enter the following command
 
 ```bash
-~# race-cli masternode genprivkey
+~# race-cli masternode genkey
 YOUR_MASTERNODE_PRIVATE_KEY
 ```
 Add this generated masternode privatekey to your skeleton from above.
