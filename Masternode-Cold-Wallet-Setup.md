@@ -3,7 +3,7 @@
 This guide covers the setup of a single masternode on a Linux system. The node will be setup as a cold node - means the coins will never leave your local wallet. 
 
 Requirements:
-* 1.000 RACE hereafter your LOCAL WALLET
+* 1.000 RACE in your LOCAL WALLET (mostly a Windows/QT Wallet)
 * Masternode Server: raced on Linux VPS (Ubuntu 15.04 x64), online 24/7 - hereafter REMOTE WALLET
 * Unique IPv4 address
 
@@ -14,10 +14,10 @@ As written above, your local wallet with your 1000 RACE will be called LOCAL her
 
 We need to collect some data, the best would be if you use the following skeleton, paste it into notepad and add the data once we find out so that you have it ready when we need it.
 ```
-TRANSACTION ID.........:
+TRANSACTION_ID.........:
 VOUT...................: 
-MASTERNODE KEY.........:
-MASTERNODE PUBLIC IP...:
+MASTERNODE_KEY.........:
+MASTERNODE_PUBLIC_IP...:
 ```
 You can already enter your public ip address (Public IP of your VPS / REMOTE WALLET).
 
@@ -52,7 +52,7 @@ YOUR_MASTERNODE_PRIVATE_KEY
 ```
 Add this generated masternode privatekey to your skeleton from above.
 
-### 3) Stop REMOTE and edit configuration file
+### 3) Restart REMOTE and edit configuration file
 We now need to stop your REMOTE raced daemon and edit the configuration file of it.
 ```bash
 ~# race-cli stop
@@ -62,6 +62,24 @@ Open race.conf (`nano ~/.racecore/race.conf`) and make sure it looks like the fo
 rpcuser=racerpc
 rpcpassword=rpcpassword
 bind=123.123.123.123:8800 (MASTERNODE PUBLIC IP - :8800 is important)
+externalip=123.123.123.123 (MASTERNODE PUBLIC IP - this time no :8800)
+daemon=1
 masternode=1
-masternodeprivkey=MASTERNODE KEY
+masternodeprivkey=MASTERNODE_KEY
 ```
+Start your remote again now:
+```bash
+~# raced
+```
+### 4) Changes on your LOCAL wallet
+Now we are going back to your LOCAL wallet and make the final changes there. Open your masternode configuration file by clicking Tools -> Open Masternode Configuration File
+Under all # put a new line which consists of the following data from your skeletion:
+```
+mn1 MASTERNODE_PUBLIC_IP:8800 MASTERNODE_KEY TRANSACTION_ID VOUT
+```
+An example is in the masternode.conf file just above which should help you.
+- Save and close the file.
+- Make sure you having the masternode tab enabled on your LOCAL wallet (Settings->Options->Wallet->Show Masternode Tab).
+- restart your LOCAL wallet (Closing and starting again)
+### 5) Start your MN
+Start your MN by clicking on the masternode tab in your LOCAL wallet and start it by rightclicking.
