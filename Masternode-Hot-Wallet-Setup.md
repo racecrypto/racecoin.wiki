@@ -104,7 +104,10 @@ Last thing after you have edited both files is to just restart your masternode:
 ~# race-cli stop
 ~# raced
 ```
-### 10) Verify masternode is running
+### 10) Install Sentinel
+Sentinel is a watchdog script based on python which **is required** and keeps your masternode health. Sentinel for a RACE Masternode can be found here: https://github.com/racecrypto/sentinel
+
+### 11) Verify masternode is running
 To verify that your masternode is started issue the following command. After a fresh startup it can take ~5 minutes until masternode is sycned and started.
 ```bash
 ~# race-cli masternode status
