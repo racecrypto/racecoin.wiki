@@ -83,3 +83,5 @@ An example is in the masternode.conf file just above which should help you.
 - restart your LOCAL wallet (Closing and starting again)
 ### 5) Start your MN
 Start your MN by clicking on the masternode tab in your LOCAL wallet and start it by right click -> Start alias.
+### 6) Install Sentinel
+Sentinel is a watchdog script based on python which **is required** and keeps your masternode health. Sentinel for a RACE Masternode can be found here: https://github.com/racecrypto/sentinel
