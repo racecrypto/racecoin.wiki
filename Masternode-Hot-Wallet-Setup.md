@@ -27,7 +27,7 @@ Important part here is that `"AssetName": "MASTERNODE_SYNC_FINISHED"`. Once the 
 
 ### 2) Generate Privatekey
 ```bash
-~# race-cli masternode genprivkey
+~# race-cli masternode genkey
 7duYOUR_MASTERNODE_PRIVATE_KEY
 ```
 Now we need to find out the wallet address of the node:
