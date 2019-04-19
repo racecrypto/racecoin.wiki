@@ -1,6 +1,8 @@
-To install a RACE-Masternode on your own VPS simply to the following steps
-1.) Open a SSH-Session to your VPS as root (e.g. on VULTR, DigitalOcean, ...)
-    (for example you can use PuTTy or BitVise to open a SSH-Session)
+# Install a RACE-Masternode on your own VPS 
+# you only have to be able to open a SSH-session as root and the rest ist copy paste
+
+## (1) Open a SSH-Session to your VPS as root 
+   for example you can use PuTTy or BitVise to open a SSH-Session on your VPS (e.g. VULTR, DigitalOcean, ...)
 2.) type in the follwing line (copy/paste)
     > bash <(curl <TOBEDONE>)
 3.) be patient and wait (minimum 60 minutes)
