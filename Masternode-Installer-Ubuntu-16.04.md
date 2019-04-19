@@ -1,4 +1,4 @@
-# Install a RACE-Masternode-Wallet on your own VPS 
+# Install a RACE-Masternode-Wallet on a VPS 
   * You only have to be able to open a SSH-session as root and copy/paste
   * Installing a RACE-MN with this steps do NOT affect other wallets/masternodes on your VPS!
   * Existing installations of other coins remain untouched!
