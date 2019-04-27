@@ -7,7 +7,7 @@
 ### (1) Open a SSH-Session to your VPS as root
 For example you can use PuTTy or BitVise to open a SSH-Session to your VPS
 ### (2) Type in the follwing line (copy-paste)
-    > bash <(curl https://github.com/racecrypto/racecoin/blob/master/race_install.sh)
+    > bash <(curl "TO BE DONE")
 ### (3) Answer 2 questions
 * Question 1: **Please confirm with a 'y' for installing a RACE-MN on your VPS under root**
 * Question 2: **Please let the script create a swapfile in the case you do not have one on your VPS.** You can choose 2GB, 4GB or NO. If you have already a swapfile on your VPS you can type 'n', otherwhise i advice to type '2', if many MNs run your VPS (>3) type '4'
