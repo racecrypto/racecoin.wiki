@@ -19,12 +19,13 @@ For example you can use PuTTy or BitVise to open a SSH-Session to your VPS
 * The installation needs some time. Please wait minimum 60 minutes. Do not close PuTTy/Bitvise. You can follow the steps on the output-window. 
 * **Please be patient and wait until all steps are done**
 ### (5) copy the blue line of the output
-* on the end of the installation-script you see an output with a blue line like `RACEMNxx <IP>:8800 <key> tx id`
+* on the end of the installation-script you see an output with a blue line like 
+`RACEMNxx <IP>:8800 <key> tx id`
 * copy the line to clipboard (NOTE: you can bring it to clipboard in PuTTy or Bitvise by marking the line and click once with the right mouse-button)
 
 # _WINDOWS_
-### (6) paste the line to the file `masternode.conf` in your DATA-directory
-* Note: if you wanna run more than one MN please replaxe the XX after RACEMN with a number (e.g. 01, 02, ...)
+### (6) paste the line to the file `masternode.conf` in your DATA-directory and replace tx and id
+* Note: if you wanna run more than one MN please replace also xx after RACEMN with a number (e.g. 01, 02, ...)
 ### (7) start/restart your wallet on Windows
 ### (8) start the masternode from your wallet on Windows
 * IMPORTANT: Wait before you start your MN until your transaction of the MN-collateral has at least 15 confirmations!
