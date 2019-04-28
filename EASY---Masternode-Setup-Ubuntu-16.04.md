@@ -19,7 +19,7 @@ For example you can use PuTTy or BitVise to open a SSH-Session to your VPS
 * The installation needs some time. Please wait minimum 60 minutes. Do not close PuTTy/Bitvise. You can follow the steps on the output-window. 
 * **Please be patient and wait until all steps are done**
 ### (5) copy the blue line of the output
-* on the end of the installation-script you see an output with a blue line like 
+* on the end of the installation-script you see an output with a blue line like the following 
 `RACEMNxx <IP>:8800 <key> tx id`
 * copy the line to clipboard (NOTE: you can bring it to clipboard in PuTTy or Bitvise by marking the line and click once with the right mouse-button)
 
