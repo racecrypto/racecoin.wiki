@@ -3,6 +3,10 @@
   * Installing a RACE-MN with this steps do NOT affect other wallets/masternodes on your VPS!
   * Existing installations of other coins remain untouched!
 
+# Requirements
+* Exactly 1000 coins transfered to your MN-address
+* TX and ID from the above transaction (on your wallet console, type 'masternode outputs')
+
 # _VPS_
 ### (1) Open a SSH-Session to your VPS as root
 For example you can use PuTTy or BitVise to open a SSH-Session to your VPS
