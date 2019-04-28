@@ -21,7 +21,7 @@ For example you can use PuTTy or BitVise to open a SSH-Session to your VPS
 ### (5) copy the blue line of the output
 * on the end of the installation-script you see an output with a blue line like the following 
 `RACEMNxx <IP>:8800 <key> tx id`
-* copy the line to clipboard (NOTE: you can bring it to clipboard in PuTTy or Bitvise by marking the line and click once with the right mouse-button)
+* copy the line to clipboard (NOTE: you can bring it to clipboard in PuTTy or Bitvise by simply marking the line)
 
 # _WINDOWS_
 ### (6) paste the line to the file `masternode.conf` in your DATA-directory and replace tx and id
